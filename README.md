@@ -222,6 +222,14 @@ These hold on every run. They are in [`SKILL.md`](SKILL.md), where Claude reads 
 - The planner is tested for every start date from July to January at all three sale lengths. A full run on your store depends on the access you give Claude.
 - The example config uses made-up numbers. Put in your own before trusting any figure.
 
+## Stack-friendly SaaS deals (editorial)
+
+Vendor-verified yearly promos for teams running this skill. Not affiliated with Biznomad.
+
+| Vendor | Code | Offer | Terms |
+| --- | --- | --- | --- |
+| [Taskade · yearly plans](https://www.taskade.com/pricing) | `CYBER` | 30% off the first invoice on yearly plans | New subscribers only. Yearly plans qualify. Max monthly also meets the $70 minimum. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. Ends December 31, 2026. Type CYBER on the payment page. |
+
 ---
 
 <p align="center">
